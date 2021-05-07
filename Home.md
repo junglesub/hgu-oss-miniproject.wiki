@@ -20,7 +20,7 @@
 
 ![](https://img.shields.io/github/milestones/progress/junglesub/hgu-oss-miniproject/1?style=for-the-badge)
 
-## 설치 방법
+## 빌드 방법
 
 1. 깃 클론을 하여 소스 코드를 다운 받는다.
 
@@ -28,7 +28,7 @@
 
 2. C 컴파일러를 이용하여 컴파일을 진행한다
 
-   `gcc -o main main.c
+   `gcc -o record main.c record.c`
 
 ## 프로그램 사용 방법
 
