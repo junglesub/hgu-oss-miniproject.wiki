@@ -15,6 +15,8 @@
 
 본 프로젝트는 수입과 지출 항목을 기록하는 가정 지출서를 프로그램화 해봤습니다.
 
+10주차 진행사항 ![](https://img.shields.io/github/milestones/progress/junglesub/hgu-oss-miniproject/1)
+
 ## 설치 방법
 
 1. 깃 클론을 하여 소스 코드를 다운 받는다.
