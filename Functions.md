@@ -30,45 +30,49 @@
 > 기록을 추가 하고 싶을 때 사용하는 함수입니다.
 
 ```C
-int createRecord(Record *r)
+int createRecord(Record *r[], int count)
 ```
 **리턴값:** (int) 성공여부
 | 파라미터 | 설명 |
 | --- | ---|
-| `Record r[]` | 기록을 담고있는 배열 |
+| `Record *r[]` | 기록을 담고있는 포인터 배열 |
+| int count | 배열에 있는 총 `Record` 갯수 |
 
 #### R: 기록 읽기 
 > 기록을 읽고 싶을 때 사용하는 기능입니다.
 
 ```C
-void readRecord(Record *r)
+void readRecord(Record *r[], int count, int readIndex)
 ```
 **리턴값:** 없음 
 | 파라미터 | 설명 |
 | --- | ---|
-| `Record r[]` | 기록을 담고있는 배열 |
+| `Record *r[]` | 기록을 담고있는 포인터 배열 |
+| int count | 배열에 있는 총 `Record` 갯수 |
+| int readIndex | 배열에서 읽을 index |
 
 #### U: 기록 업데이트
 > 기록을 업데이트 하고 싶을 때 사용하는 함수입니다.
 
 ```C
-int updateRecord(Record *r)
+int updateRecord(Record *r[], int record_num)
 ```
 **리턴값:** (int) 성공여부
 | 파라미터 | 설명 |
 | --- | ---|
-| `Record r[]` | 기록을 담고있는 배열 |
+| `Record *r[]` | 기록을 담고있는 포인터 배열 |
+| int update | 배열에서 업데이트 할 인덱스 |
 
 #### D: 기록 삭제
 > 기록을 삭제하고 싶을 때 사용하는 함수입니다.
 
 ```C
-void deleteRecord(Record r[], int count, int delIndex)
+void deleteRecord(Record *r[], int count, int delIndex)
 ```
 **리턴값:** 없음
 | 파라미터 | 설명 |
 | --- | ---|
-| `Record r[]` | 기록을 담고있는 배열 |
+| `Record *r[]` | 기록을 담고있는 포인터 배열 |
 | `int count` | 배열에 있는 총 `Record ` 갯수 |
 | `int delIndex` | 삭제하고 싶은 `Record` 의 인덱스 번호 |
 
@@ -174,22 +178,22 @@ int selectMenu()
 > 모든 기록을 출력하고 싶을 때 사용하는 함수입니다.
 
 ```C
-void listRecord(Record *r, int record_num)
+void listRecord(Record *r[], int count) 
 ```
 **리턴값:** 없음
 | 파라미터 | 설명 |
 | --- | ---|
-| `Record r*` | 기록을 담고있는 배열 |
-| `int record_num` | 배열에 있는 총 `Record ` 갯수 |
+| `Record *r[]` | 기록을 담고있는 포인터 배열 |
+| int count | 배열에 있는 총 `Record` 갯수 |
 
 #### 데이터 선택 함수 
 > 모든 기록을 출력하고 싶을 때 사용하는 함수입니다.
 
 ```C
-int selectDataNo(Record *r, int record_num)
+int selectDataNo(Record *r[], int count) 
 ```
 **리턴값:** (int) 선택된 데이터
 | 파라미터 | 설명 |
 | --- | ---|
-| `Record r*` | 기록을 담고있는 배열 |
-| `int record_num` | 배열에 있는 총 `Record ` 갯수 |
+| `Record *r[]` | 기록을 담고있는 포인터 배열 |
+| int count | 배열에 있는 총 `Record` 갯수 |
