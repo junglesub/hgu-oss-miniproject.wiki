@@ -35,7 +35,7 @@ int createRecord(Record *r[], int count)
 | 파라미터 | 설명 |
 | --- | ---|
 | `Record *r[]` | 기록을 담고있는 포인터 배열 |
-| int count | 배열에 있는 총 `Record` 갯수 |
+| int count | 배열에 있는 총 `Record` 개수 |
 
 #### R: 기록 읽기 
 > 기록을 읽고 싶을 때 사용하는 기능입니다.
@@ -47,7 +47,7 @@ void readRecord(Record *r[], int count, int readIndex)
 | 파라미터 | 설명 |
 | --- | ---|
 | `Record *r[]` | 기록을 담고있는 포인터 배열 |
-| int count | 배열에 있는 총 `Record` 갯수 |
+| int count | 배열에 있는 총 `Record` 개수 |
 | int readIndex | 배열에서 읽을 index |
 
 #### U: 기록 업데이트
@@ -66,13 +66,13 @@ int updateRecord(Record *r[], int record_num)
 > 기록을 삭제하고 싶을 때 사용하는 함수입니다.
 
 ```C
-void deleteRecord(Record *r[], int count, int delIndex)
+void deleteRecord(Record *r[], int *count, int delIndex)
 ```
 **리턴값:** 없음
 | 파라미터 | 설명 |
 | --- | ---|
 | `Record *r[]` | 기록을 담고있는 포인터 배열 |
-| `int count` | 배열에 있는 총 `Record ` 갯수 |
+| `int *count` | 배열에 있는 총 `Record ` 개수 포인터 (함수가 자동으로 1을 감소함) |
 | `int delIndex` | 삭제하고 싶은 `Record` 의 인덱스 번호 |
 
 
@@ -88,7 +88,7 @@ void printMonthRecords(Record r[], int count, char* yearmonth)
 | 파라미터 | 설명 |
 | --- | ---|
 | `Record r[]` | 기록을 담고있는 배열 |
-| `int count` | 배열에 있는 총 `Record ` 갯수 |
+| `int count` | 배열에 있는 총 `Record ` 개수 |
 | `char* yearmonth` | 검색하고 싶은 년-월 (형식 필수) |
 
 #### 결제수단 검색
@@ -101,7 +101,7 @@ void printPaymentMethod(Record r[], int count, char paymentmethod)
 | 파라미터 | 설명 |
 | --- | ---|
 | `Record r[]` | 기록을 담고있는 배열 |
-| `int count` | 배열에 있는 총 `Record ` 갯수 |
+| `int count` | 배열에 있는 총 `Record ` 개수 |
 | `char paymentmethod` | 검색하고 싶은 결제수단 |
 
 #### 항목별 내용 확인 
@@ -114,7 +114,7 @@ void searchBreakdown(Record *r, char management_type[])
 | 파라미터 | 설명 |
 | --- | ---|
 | `Record r[]` | 기록을 담고있는 배열 |
-| `int count` | 배열에 있는 총 `Record ` 갯수 |
+| `int count` | 배열에 있는 총 `Record ` 개수 |
 | `char management_type[]` | 찾고 싶은 항목 |
 
 #### 금액 내용 확인 
@@ -127,7 +127,7 @@ void void searchPrice(Record *r, char management_type[])
 | 파라미터 | 설명 |
 | --- | ---|
 | `Record r[]` | 기록을 담고있는 배열 |
-| `int count` | 배열에 있는 총 `Record ` 갯수 |
+| `int count` | 배열에 있는 총 `Record ` 개수 |
 | `char management_type[]` | 찾고 싶은 항목 |
 
 
@@ -144,7 +144,7 @@ void save(Record r[], int count, char* filename)
 | 파라미터 | 설명 |
 | --- | ---|
 | `Record r[]` | 기록을 담고있는 배열 |
-| `int count` | 배열에 있는 총 `Record ` 갯수 |
+| `int count` | 배열에 있는 총 `Record ` 개수 |
 | `char* filename`| 저장할 파일 이름|
 
 #### 기록 불러오기
@@ -157,7 +157,7 @@ void load(Record r[], int* count, char* filename)
 | 파라미터 | 설명 |
 | --- | ---|
 | `Record r[]` | 기록을 담고있는 배열 |
-| `int* count` | 배열에 있는 총 `Record ` 갯수의 포인터 |
+| `int* count` | 배열에 있는 총 `Record ` 개수의 포인터 |
 | `char* filename`| 저장할 파일 이름|
 
 ### 기타
@@ -183,7 +183,7 @@ void listRecord(Record *r[], int count)
 | 파라미터 | 설명 |
 | --- | ---|
 | `Record *r[]` | 기록을 담고있는 포인터 배열 |
-| int count | 배열에 있는 총 `Record` 갯수 |
+| int count | 배열에 있는 총 `Record` 개수 |
 
 #### 데이터 선택 함수 
 > 모든 기록을 출력하고 싶을 때 사용하는 함수입니다.
@@ -195,4 +195,4 @@ int selectDataNo(Record *r[], int count)
 | 파라미터 | 설명 |
 | --- | ---|
 | `Record *r[]` | 기록을 담고있는 포인터 배열 |
-| int count | 배열에 있는 총 `Record` 갯수 |
+| int count | 배열에 있는 총 `Record` 개수 |
