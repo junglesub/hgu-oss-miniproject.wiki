@@ -160,10 +160,10 @@ int loadRecord(Record *r[])
 ### 기타
 
 #### 메뉴 선택 
-> 사용자에게 메뉴 입력을 받습니다.
+> 사용자에게 사용 가능한 메뉴를 보여주고 메뉴 입력을 받습니다.
 
 ```C
-int selectMenu()
+int selectMenu(void)
 ```
 **리턴값:** (int) 사용자가 선택한 입력값 
 | 파라미터 | 설명 |
