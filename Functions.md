@@ -121,14 +121,14 @@ void searchBreakdown(Record *r, char management_type[])
 > 해당 금액을 가지고 있는 모든 수입/지출 기록을 출력합니다.
 
 ```C
-void void searchPrice(Record *r, char management_type[])
+void searchPrice(Record *r[], int count, int management_category)
 ```
 **리턴값:** 없음
 | 파라미터 | 설명 |
 | --- | ---|
-| `Record r[]` | 기록을 담고있는 배열 |
+| `Record *r[]` | 기록을 담고있는 배열 |
 | `int count` | 배열에 있는 총 `Record ` 개수 |
-| `char management_type[]` | 찾고 싶은 항목 |
+| `int management_category` | 찾고 싶은 항목 번호 |
 
 
 
