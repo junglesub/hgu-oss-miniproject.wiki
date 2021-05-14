@@ -135,30 +135,27 @@ void void searchPrice(Record *r, char management_type[])
 ### 파일 불러오기 및 저장
 
 #### 기록 저장
-> 기록을 파일에 저장하고 싶을때 사용합니다.
+> 기록을 `Record.txt` 파일에 저장하고 싶을때 사용합니다.
 
 ```C
-void save(Record r[], int count, char* filename)
+void saveRecord(Record *r[], int count)
 ```
 **리턴값:** 없음
 | 파라미터 | 설명 |
 | --- | ---|
-| `Record r[]` | 기록을 담고있는 배열 |
-| `int count` | 배열에 있는 총 `Record ` 개수 |
-| `char* filename`| 저장할 파일 이름|
+| `Record *r[]` | 기록을 담고있는 포인터 배열 |
+| `int count` | 배열에 있는 총 `Record` 개수 |
 
 #### 기록 불러오기
-> 파일에서 기록을 불러오고 싶을 때 사용합니다.
+> `Record.txt` 파일에서 기록을 불러오고 싶을 때 사용합니다.
 
 ```C
-void load(Record r[], int* count, char* filename)
+int loadRecord(Record *r[])
 ```
-**리턴값:** 없음
+**리턴값:** (int) 불러온 아이템의 개수.
 | 파라미터 | 설명 |
 | --- | ---|
-| `Record r[]` | 기록을 담고있는 배열 |
-| `int* count` | 배열에 있는 총 `Record ` 개수의 포인터 |
-| `char* filename`| 저장할 파일 이름|
+| `Record *r[]` | 기록을 담고있는 포인터 배열 |
 
 ### 기타
 
