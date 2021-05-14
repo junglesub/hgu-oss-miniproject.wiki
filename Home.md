@@ -19,6 +19,7 @@
 ### 주차별 진행사항
 
 ![](https://img.shields.io/github/milestones/progress/junglesub/hgu-oss-miniproject/1?style=for-the-badge)
+![](https://img.shields.io/github/milestones/progress/junglesub/hgu-oss-miniproject/2?style=for-the-badge)
 
 ## 빌드 방법
 
