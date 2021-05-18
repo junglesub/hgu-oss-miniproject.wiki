@@ -38,17 +38,16 @@ int createRecord(Record *r[], int count)
 | int count | 배열에 있는 총 `Record` 개수 |
 
 #### R: 기록 읽기 
-> 기록을 읽고 싶을 때 사용하는 기능입니다.
+> 한개의 기록을 읽고 형식에 맞춰 보여줍니다.
 
 ```C
-void readRecord(Record *r[], int count, int readIndex)
+void readRecord(Record *r, int redIndex)
 ```
 **리턴값:** 없음 
 | 파라미터 | 설명 |
 | --- | ---|
-| `Record *r[]` | 기록을 담고있는 포인터 배열 |
-| int count | 배열에 있는 총 `Record` 개수 |
-| int readIndex | 배열에서 읽을 index |
+| `Record *r` | 출력할 `Record`의 위치 |
+| int redIndex | 형식에 맞춰 보여줄 번호 |
 
 #### U: 기록 업데이트
 > 기록을 업데이트 하고 싶을 때 사용하는 함수입니다.
@@ -82,43 +81,46 @@ void deleteRecord(Record *r[], int *count, int delIndex)
 > 해당 월에 기록된 모든 수입/지출 기록을 출력합니다.
 
 ```C
-void printMonthRecords(Record r[], int count, char* yearmonth)
+void searchMonth(Record *r[], int count, int cat, char* yearmonth)
 ```
 **리턴값:** 없음
 | 파라미터 | 설명 |
 | --- | ---|
-| `Record r[]` | 기록을 담고있는 배열 |
+| `Record *r[]` | 기록을 담고있는 배열 |
 | `int count` | 배열에 있는 총 `Record ` 개수 |
+| `int cat` | 검색 할 category |
 | `char* yearmonth` | 검색하고 싶은 년-월 (형식 필수) |
 
 #### 결제수단 검색
 > 해당 결제 수단으로 등록된 모든 수입/지출 기록을 출력합니다.
 
 ```C
-void printPaymentMethod(Record r[], int count, char paymentmethod)
+void searchPaymentMethod(Record *r[], int count, char paymentmethod)
 ```
 **리턴값:** 없음
 | 파라미터 | 설명 |
 | --- | ---|
-| `Record r[]` | 기록을 담고있는 배열 |
+| `Record *r[]` | 기록을 담고있는 배열 |
 | `int count` | 배열에 있는 총 `Record ` 개수 |
+| `int cat` | 검색 할 category |
 | `char paymentmethod` | 검색하고 싶은 결제수단 |
 
 #### 항목별 내용 확인 
 > 해당 항목을 가지고 있는 모든 수입/지출 기록을 출력합니다.
 
 ```C
-void searchBreakdown(Record *r, char management_type[])
+void searchItem(Record *r[], int count, int management_category int management_type)
 ```
 **리턴값:** 없음
 | 파라미터 | 설명 |
 | --- | ---|
-| `Record r[]` | 기록을 담고있는 배열 |
+| `Record *r[]` | 기록을 담고있는 배열 |
 | `int count` | 배열에 있는 총 `Record ` 개수 |
-| `char management_type[]` | 찾고 싶은 항목 |
+| `int management_category` | 검색 할 category |
+| `int management_type` | 찾고 싶은 항목 번호 |
 
 #### 금액 내용 확인 
-> 해당 금액을 가지고 있는 모든 수입/지출 기록을 출력합니다.
+> 검색하고 싶은 금액을 입력받고 해당 금액 범위에 있는 항목을 검색합니다.
 
 ```C
 void searchPrice(Record *r[], int count, int management_category)
@@ -128,7 +130,7 @@ void searchPrice(Record *r[], int count, int management_category)
 | --- | ---|
 | `Record *r[]` | 기록을 담고있는 배열 |
 | `int count` | 배열에 있는 총 `Record ` 개수 |
-| `int management_category` | 찾고 싶은 항목 번호 |
+| `int management_category` | 검색 할 category |
 
 
 
