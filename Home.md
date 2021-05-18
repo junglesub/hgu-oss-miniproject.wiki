@@ -21,15 +21,36 @@
 
 ## 담당자 및 개발일정
 
-권유리
+권유리(한동대학교 19학번)
 - createRecord(기록 추가), updateRecord(기록 업데이트) 함수
 - loadRecord(파일 불러오기), saveRecord(파일 저장), selectMenu(메뉴 선택), selectDataNo(번호 선택) 함수, Makefile 파일
 - searchPrice(금액별 내역 검색) 함수
 
-유정섭
+유정섭(한동대학교 20학번)
 - readRecord(기록 1개 조회), deleteRecord(기록 삭제) 함수 
 - listRecord(전체 기록 조회), .gitignore 파일
 - searchMonth(월간 내역 검사),searchItem(항목별 내역 검사), searchPaymentMethod(결제수단별 내역 검색) 함수
+
+### 개발일정
+4/29-5/2(9주차)
+-주제 선정 및 역할 분담
+-프로그램 설계(10개 기능 선정)
+-README.md 파일 작성
+
+5/3-5/9(10주차)
+-CRUD 기능 구현
+-Makefile 파일 작성
+-.gitignore 파일 작성
+-WIKI 작성(CRUD 기능)
+
+5/10-5/16(11주차)
+-파일 저장, 불러오기 구현
+-4가지 검색 기능 구현 
+-Licence 추가
+-WIKI 최종 작성
+
+5/17-5/18(12주차)
+피드백 반영하여 프로젝트 완료
 
 ### 주차별 세부 진행사항
 
