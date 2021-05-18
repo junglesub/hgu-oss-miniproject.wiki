@@ -22,21 +22,35 @@
 
 ## 1. 새로운 항목 추가
 
+![](https://github.com/junglesub/hgu-oss-miniproject/raw/master/screenshots/week11/1.%20%EA%B8%B0%EB%A1%9D%20%EC%B6%94%EA%B0%80/1.png)
+
+![](https://github.com/junglesub/hgu-oss-miniproject/raw/master/screenshots/week11/1.%20%EA%B8%B0%EB%A1%9D%20%EC%B6%94%EA%B0%80/2.png)
+
+![](https://github.com/junglesub/hgu-oss-miniproject/raw/master/screenshots/week11/1.%20%EA%B8%B0%EB%A1%9D%20%EC%B6%94%EA%B0%80/3.png)
+
+![](https://github.com/junglesub/hgu-oss-miniproject/raw/master/screenshots/week11/1.%20%EA%B8%B0%EB%A1%9D%20%EC%B6%94%EA%B0%80/4.png)
+
 메뉴 화면에서 `1` 입력 후 해당 메뉴에 접근하실 수 있습니다. 일시를 입력하신 후에 수입 / 지출을 정하실 수 있으며, 수입 / 지출을 정하실 경우 수입에 맞는 항목을 고르실 수 있습니다.
 
 입력 받는 항목들은 `일시`, `수입 / 지출`, `수입 항목`, `금액`, `결재수단` 입니다. 입력 후에 자동으로 프로그램에 추가가 됩니다.
 
 ## 2. 전체 기록 조회
 
+![](https://github.com/junglesub/hgu-oss-miniproject/raw/master/screenshots/week11/2.%20%EC%A0%84%EC%B2%B4%20%EA%B8%B0%EB%A1%9D%20%EC%A1%B0%ED%9A%8C.png)
+
 추가를 완료한 후 `2번`을 눌러 등록된 전체 기록을 확인하실 수 있습니다.
 
 ## 3. 기록 수정
+
+![](https://github.com/junglesub/hgu-oss-miniproject/raw/master/screenshots/week11/3.%20%EA%B8%B0%EB%A1%9D%20%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8.png)
 
 메뉴에서 `3번`을 눌러 업데이트 메뉴로 진입한 후에 수정하고 싶은 번호를 수정한 후에  `일시`, `수입 / 지출`, `수입 항목`, `금액`, `결재수단` 항목을 수정할 수 있습니다.
 
 **항목 수정 후 복구가 안되니 신중해주세요.**
 
 ## 4. 기록 삭제
+
+![](https://github.com/junglesub/hgu-oss-miniproject/raw/master/screenshots/week11/4.%20%EA%B8%B0%EB%A1%9D%20%EC%82%AD%EC%A0%9C.png)
 
 메뉴에서 `4번`을 눌러 삭제 메뉴로 들어가 원하는 번호를 선택하면 해당 번호가 삭제가 됩니다. 
 
@@ -48,16 +62,24 @@
 
 ## 6. 월간 내역 검색
 
+![](https://github.com/junglesub/hgu-oss-miniproject/raw/master/screenshots/week11/6.%20%EC%9B%94%EA%B0%84%20%EB%82%B4%EC%97%AD%20%EA%B2%80%EC%83%89.png)
+
 수입/지출을 지정한 후에, 검색하고 싶은 월을 `yyyy-mm` 방힉으로 입력합니다.
 
 ## 7. 항목별 내역 검색
+
+![](https://github.com/junglesub/hgu-oss-miniproject/raw/master/screenshots/week11/7.%20%ED%95%AD%EB%AA%A9%EB%B3%84%20%EB%82%B4%EC%97%AD%20%EA%B2%80%EC%83%89.png)
 
 수입/지출을 지정한 후에, 검색하고 싶은 수입/지출 항목을 선택합니다.
 
 ## 8. 금액별 내역 검색
 
+![](https://github.com/junglesub/hgu-oss-miniproject/raw/master/screenshots/week11/8.%20%EA%B8%88%EC%95%A1%EB%B3%84%20%EB%82%B4%EC%97%AD%20%EA%B2%80%EC%83%89.png)
+
 수입/지출을 지정한 후에, 검색하고 싶은 최소 금액, 최대 금액을 공백으로 띄어 입력합니다.
 
 ## 9. 결제수단별 내역 검색
+
+![](https://github.com/junglesub/hgu-oss-miniproject/raw/master/screenshots/week11/9.%20%EA%B2%B0%EC%A0%9C%EC%88%98%EB%8B%A8%EB%B3%84%20%EB%82%B4%EC%97%AD%20%EA%B2%80%EC%83%89.png)
 
 수입/지출을 지정한 후에, 검색하고 싶은 결제 수단을 선택합니다.
