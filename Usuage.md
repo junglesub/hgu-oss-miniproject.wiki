@@ -62,7 +62,8 @@
 ![](https://github.com/junglesub/hgu-oss-miniproject/raw/master/screenshots/week11/5.%20%ED%8C%8C%EC%9D%BC%20%EC%A0%80%EC%9E%A5%20%EB%B0%8F%20%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0/2.%20record.txt%20%ED%8C%8C%EC%9D%BC%20%ED%99%95%EC%9D%B8.png)
 ![](https://raw.githubusercontent.com/junglesub/hgu-oss-miniproject/master/screenshots/week11/5.%20%ED%8C%8C%EC%9D%BC%20%EC%A0%80%EC%9E%A5%20%EB%B0%8F%20%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0/3.%20%ED%8C%8C%EC%9D%BC%20%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0.png)
 
-파일을 저장합니다.
+메뉴에서 5번을 선택하여 전체 기록 내역을 `record.txt`에 저장을 합니다.  
+다음 실행시 `record.txt` 파일에서 기록 내역을 자동으로 불러옵니다.
 
 ## 6. 월간 내역 검색
 
