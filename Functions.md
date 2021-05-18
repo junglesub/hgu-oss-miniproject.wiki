@@ -10,16 +10,16 @@
     - [D: 기록 삭제](#d-기록-삭제)
   - [검색기능](#검색기능)
     - [월간 검색](#월간-검색)
-    - [결제수단 검색](#결제수단-검색)
-    - [항목별 내용 확인](#항목별-내용-확인)
-    - [금액 내용 확인](#금액-내용-확인)
+    - [항목별 검색](#항목별-검색)
+    - [금액별 검색](#금액별-검색)
+    - [결제 수단별 검색](#결제-수단별-검색)
   - [파일 불러오기 및 저장](#파일-불러오기-및-저장)
     - [기록 저장](#기록-저장)
     - [기록 불러오기](#기록-불러오기)
   - [기타](#기타)
     - [메뉴 선택](#메뉴-선택)
     - [모든 기록 출력](#모든-기록-출력)
-    - [데이터 선택 함수](#데이터-선택-함수)
+    - [전체 기록 조회](#전체-기록-조회)
 
 ---
 
@@ -91,21 +91,7 @@ void searchMonth(Record *r[], int count, int cat, char* yearmonth)
 | `int cat` | 검색 할 category |
 | `char* yearmonth` | 검색하고 싶은 년-월 (형식 필수) |
 
-#### 결제수단 검색
-> 해당 결제 수단으로 등록된 모든 수입/지출 기록을 출력합니다.
-
-```C
-void searchPaymentMethod(Record *r[], int count, char paymentmethod)
-```
-**리턴값:** 없음
-| 파라미터 | 설명 |
-| --- | ---|
-| `Record *r[]` | 기록을 담고있는 배열 |
-| `int count` | 배열에 있는 총 `Record ` 개수 |
-| `int cat` | 검색 할 category |
-| `char paymentmethod` | 검색하고 싶은 결제수단 |
-
-#### 항목별 내용 확인 
+#### 항목별 검색
 > 해당 항목을 가지고 있는 모든 수입/지출 기록을 출력합니다.
 
 ```C
@@ -119,7 +105,7 @@ void searchItem(Record *r[], int count, int management_category int management_t
 | `int management_category` | 검색 할 category |
 | `int management_type` | 찾고 싶은 항목 번호 |
 
-#### 금액 내용 확인 
+#### 금액별 검색
 > 검색하고 싶은 금액을 입력받고 해당 금액 범위에 있는 항목을 검색합니다.
 
 ```C
@@ -132,7 +118,19 @@ void searchPrice(Record *r[], int count, int management_category)
 | `int count` | 배열에 있는 총 `Record ` 개수 |
 | `int management_category` | 검색 할 category |
 
+#### 결제 수단별 검색
+> 해당 결제 수단으로 등록된 모든 수입/지출 기록을 출력합니다.
 
+```C
+void searchPaymentMethod(Record *r[], int count, char paymentmethod)
+```
+**리턴값:** 없음
+| 파라미터 | 설명 |
+| --- | ---|
+| `Record *r[]` | 기록을 담고있는 배열 |
+| `int count` | 배열에 있는 총 `Record ` 개수 |
+| `int cat` | 검색 할 category |
+| `char paymentmethod` | 검색하고 싶은 결제수단 |
 
 ### 파일 불러오기 및 저장
 
@@ -184,7 +182,7 @@ void listRecord(Record *r[], int count)
 | `Record *r[]` | 기록을 담고있는 포인터 배열 |
 | int count | 배열에 있는 총 `Record` 개수 |
 
-#### 데이터 선택 함수 
+#### 전체 기록 조회
 > 모든 기록을 출력하고 싶을 때 사용하는 함수입니다.
 
 ```C
