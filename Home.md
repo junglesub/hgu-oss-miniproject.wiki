@@ -22,14 +22,14 @@
 ## 담당자 및 개발일정
 
 권유리
-- Create, Update 함수
-- Load, Save, 전체 기록 조회, 번호 선택 함수
-- 금액별 내역 검색 함수
+- createRecord(기록 추가), updateRecord(기록 업데이트) 함수
+- loadRecord(파일 불러오기), saveRecord(파일 저장), selectMenu(메뉴 선택), selectDataNo(번호 선택) 함수, Makefile 파일
+- searchPrice(금액별 내역 검색) 함수
 
 유정섭
-- Read(기록 1개 조회), Delete 함수 
-- Save, 메뉴 선택 함수
-- 월간, 항목별, 결제수단별 내역 검색 함수
+- readRecord(기록 1개 조회), deleteRecord(기록 삭제) 함수 
+- listRecord(전체 기록 조회), .gitignore 파일
+- searchMonth(월간 내역 검사),searchItem(항목별 내역 검사), searchPaymentMethod(결제수단별 내역 검색) 함수
 
 ### 주차별 세부 진행사항
 
