@@ -4,9 +4,9 @@
 
 - [목차](#목차)
 - [메뉴](#메뉴)
-- [1. 새로운 항목 추가](#1-새로운-항목-추가)
+- [1. 새로운 기록 추가](#1-새로운-기록-추가)
 - [2. 전체 기록 조회](#2-전체-기록-조회)
-- [3. 기록 수정](#3-기록-수정)
+- [3. 기록 업데이트](#3-기록-업데이트)
 - [4. 기록 삭제](#4-기록-삭제)
 - [5. 파일 저장](#5-파일-저장)
 - [6. 월간 내역 검색](#6-월간-내역-검색)
@@ -20,7 +20,7 @@
 
 해당 화면에서 원하시는 메뉴를 선택하실 수 있어요.
 
-## 1. 새로운 항목 추가
+## 1. 새로운 기록 추가
 
 ![](https://github.com/junglesub/hgu-oss-miniproject/raw/master/screenshots/week11/1.%20%EA%B8%B0%EB%A1%9D%20%EC%B6%94%EA%B0%80/1.png)
 
@@ -40,13 +40,13 @@
 
 추가를 완료한 후 `2번`을 눌러 등록된 전체 기록을 확인하실 수 있습니다.
 
-## 3. 기록 수정
+## 3. 기록 업데이트
 
 ![](https://github.com/junglesub/hgu-oss-miniproject/raw/master/screenshots/week11/3.%20%EA%B8%B0%EB%A1%9D%20%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8.png)
 
-메뉴에서 `3번`을 눌러 업데이트 메뉴로 진입한 후에 수정하고 싶은 번호를 수정한 후에  `일시`, `수입 / 지출`, `수입 항목`, `금액`, `결재수단` 항목을 수정할 수 있습니다.
+메뉴에서 `3번`을 눌러 업데이트 메뉴로 진입한 후에 업데이트하고 싶은 번호를 업데이트한 후에  `일시`, `수입 / 지출`, `수입 항목`, `금액`, `결재수단` 항목을 업데이트 할 수 있습니다.
 
-**항목 수정 후 복구가 안되니 신중해주세요.**
+**항목 업데이트 후 복구가 안되니 신중해주세요.**
 
 ## 4. 기록 삭제
 
@@ -58,19 +58,23 @@
 
 ## 5. 파일 저장
 
+![](https://github.com/junglesub/hgu-oss-miniproject/raw/master/screenshots/week11/5.%20%ED%8C%8C%EC%9D%BC%20%EC%A0%80%EC%9E%A5%20%EB%B0%8F%20%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0/1.%20%ED%8C%8C%EC%9D%BC%20%EC%A0%80%EC%9E%A5.png)
+![](https://github.com/junglesub/hgu-oss-miniproject/raw/master/screenshots/week11/5.%20%ED%8C%8C%EC%9D%BC%20%EC%A0%80%EC%9E%A5%20%EB%B0%8F%20%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0/2.%20record.txt%20%ED%8C%8C%EC%9D%BC%20%ED%99%95%EC%9D%B8.png)
+![](https://raw.githubusercontent.com/junglesub/hgu-oss-miniproject/master/screenshots/week11/5.%20%ED%8C%8C%EC%9D%BC%20%EC%A0%80%EC%9E%A5%20%EB%B0%8F%20%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0/3.%20%ED%8C%8C%EC%9D%BC%20%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0.png)
+
 파일을 저장합니다.
 
 ## 6. 월간 내역 검색
 
 ![](https://github.com/junglesub/hgu-oss-miniproject/raw/master/screenshots/week11/6.%20%EC%9B%94%EA%B0%84%20%EB%82%B4%EC%97%AD%20%EA%B2%80%EC%83%89.png)
 
-수입/지출을 지정한 후에, 검색하고 싶은 월을 `yyyy-mm` 방힉으로 입력합니다.
+수입/지출을 지정한 후에, 검색하고 싶은 월을 `yyyy-mm` 형식으로 입력합니다.
 
 ## 7. 항목별 내역 검색
 
 ![](https://github.com/junglesub/hgu-oss-miniproject/raw/master/screenshots/week11/7.%20%ED%95%AD%EB%AA%A9%EB%B3%84%20%EB%82%B4%EC%97%AD%20%EA%B2%80%EC%83%89.png)
 
-수입/지출을 지정한 후에, 검색하고 싶은 수입/지출 항목을 선택합니다.
+수입/지출을 지정한 후에, 검색하고 싶은 수입 또는 지출의 세부 항목을 입력합니다.
 
 ## 8. 금액별 내역 검색
 
