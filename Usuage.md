@@ -69,22 +69,22 @@
 
 ![](https://github.com/junglesub/hgu-oss-miniproject/raw/master/screenshots/week11/6.%20%EC%9B%94%EA%B0%84%20%EB%82%B4%EC%97%AD%20%EA%B2%80%EC%83%89.png)
 
-수입/지출을 지정한 후에, 검색하고 싶은 월을 `yyyy-mm` 형식으로 입력합니다.
+수입/지출을 지정한 후에, 검색하고 싶은 월을 `yyyy-mm` 형식으로 입력하면 사용자가 원하는 월의 모든 기록을 확인할 수 있습니다.
 
 ## 7. 항목별 내역 검색
 
 ![](https://github.com/junglesub/hgu-oss-miniproject/raw/master/screenshots/week11/7.%20%ED%95%AD%EB%AA%A9%EB%B3%84%20%EB%82%B4%EC%97%AD%20%EA%B2%80%EC%83%89.png)
 
-수입/지출을 지정한 후에, 검색하고 싶은 수입 또는 지출의 세부 항목을 입력합니다.
+수입/지출을 지정한 후에, 검색하고 싶은 수입 또는 지출의 세부항목을 입력하면 사용자가 원하는 세부항목의 모든 기록을 확인할 수 있습니다.
 
 ## 8. 금액별 내역 검색
 
 ![](https://github.com/junglesub/hgu-oss-miniproject/raw/master/screenshots/week11/8.%20%EA%B8%88%EC%95%A1%EB%B3%84%20%EB%82%B4%EC%97%AD%20%EA%B2%80%EC%83%89.png)
 
-수입/지출을 지정한 후에, 검색하고 싶은 최소 금액, 최대 금액을 공백으로 띄어 입력합니다.
+수입/지출을 지정한 후에, 검색하고 싶은 최소 금액, 최대 금액을 공백으로 띄어 입력하면 사용자가 원하는 금액대의 모든 기록을 확인할 수 있습니다.
 
-## 9. 결제수단별 내역 검색
+## 9. 결제 수단별 내역 검색
 
 ![](https://github.com/junglesub/hgu-oss-miniproject/raw/master/screenshots/week11/9.%20%EA%B2%B0%EC%A0%9C%EC%88%98%EB%8B%A8%EB%B3%84%20%EB%82%B4%EC%97%AD%20%EA%B2%80%EC%83%89.png)
 
-수입/지출을 지정한 후에, 검색하고 싶은 결제 수단을 선택합니다.
+수입/지출을 지정한 후에, 검색하고 싶은 결제 수단을 입력하면 사용자가 원하는 결제 수단의 모든 기록을 확인할 수 있습니다.
